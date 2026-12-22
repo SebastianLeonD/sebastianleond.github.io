@@ -70,3 +70,40 @@ details p{margin:.5em 0 .2em}
 footer{color:#fff;text-align:center;padding:10px 0 40px;font-weight:700}
 footer a{color:#fff;margin:0 8px}
 .cta{text-align:center}
+
+/* ---- v2 polish ---- */
+body{background:linear-gradient(180deg,var(--sky-top) 0,var(--sky-mid) 900px,var(--sky-deep) 2200px,#15519c) }
+.hero{min-height:500px}
+.hero .copy{padding:34px 34px 30px}
+.hero .logo{width:min(380px,78%);height:auto;margin:0 0 14px;filter:drop-shadow(0 6px 0 rgba(16,58,114,.35))}
+.hero h1{margin-bottom:.25em}
+.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{background:rgba(11,26,46,.55);color:#fff;border:2px solid rgba(255,255,255,.55);border-radius:999px;padding:4px 12px;font:800 14px Nunito,sans-serif}
+.sec-title.left{text-align:left}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.steps .card{display:flex;gap:16px;align-items:flex-start;padding:16px 20px;box-shadow:0 5px 0 rgba(16,58,114,.35)}
+.steps h3{margin:0 0 2px}
+.steps p{margin:0}
+.num{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--gold);border:3px solid #fff;
+  box-shadow:0 4px 0 var(--gold-lip);font:800 22px "Baloo 2",sans-serif;color:var(--ink)}
+.card{box-shadow:0 5px 0 rgba(16,58,114,.35)}
+.mode{min-height:170px;border-radius:22px;background:center/cover no-repeat;padding:20px 22px;display:flex;flex-direction:column;justify-content:center;
+  box-shadow:0 6px 0 rgba(16,58,114,.45)}
+.mode h3{font-size:30px;margin:0 0 4px}
+.mode p{color:#fff;font-weight:800;max-width:62%;margin:0;text-shadow:0 2px 0 rgba(0,0,0,.25)}
+.feat{text-align:center}
+.feat .art{height:100px;display:flex;align-items:flex-end;justify-content:center;gap:8px;margin-bottom:8px}
+.feat .art img{height:auto;filter:drop-shadow(0 4px 0 rgba(16,58,114,.25))}
+.shots{justify-content:safe center}
+.faq{max-width:760px;margin-left:auto;margin-right:auto}
+.faq .more{text-align:center;color:#fff}
+.faq .more a{color:#fff}
+.final{display:flex;align-items:center;gap:22px;flex-wrap:wrap;justify-content:center;background:var(--gold);border:4px solid #fff;border-radius:26px;
+  padding:22px 28px;box-shadow:0 8px 0 var(--gold-lip);margin-bottom:34px}
+.final h2{font-size:32px;margin:0;color:var(--ink)}
+.final p{margin:2px 0 0;color:var(--ink);font-weight:800}
+.final > div{flex:1;min-width:220px}
+@media (max-width:720px){.hero .copy{padding:22px}.mode p{max-width:70%}.final{text-align:center}.final > div{flex-basis:100%}}
+.mode p{max-width:56%;font-size:15px;line-height:1.35;text-shadow:2px 0 rgba(16,40,80,.8),-2px 0 rgba(16,40,80,.8),0 2px rgba(16,40,80,.8),0 -2px rgba(16,40,80,.8),
+  1.5px 1.5px rgba(16,40,80,.8),-1.5px 1.5px rgba(16,40,80,.8),1.5px -1.5px rgba(16,40,80,.8),-1.5px -1.5px rgba(16,40,80,.8)}
